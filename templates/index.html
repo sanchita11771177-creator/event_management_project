@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="auth-container">
+  <h2>Welcome to the College Event Portal 🎓</h2>
+  <p>Please login or sign up to continue.</p>
+  <div class="auth-buttons">
+    <a href="{{ url_for('login') }}" class="btn">Login</a>
+    <a href="{{ url_for('signup') }}" class="btn secondary">Sign Up</a>
+  </div>
+</div>
+{% endblock %}
